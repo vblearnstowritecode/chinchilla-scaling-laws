@@ -29,4 +29,4 @@ All models start from random weights and are scored on the same `323,515`-token 
 
 Want to run the FLOP math unit tests or reproduce the 4-model fixed-compute race on GPU?
 
-👉 Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)**
+Read **[AGENT_REPLICATE.md](./AGENT_REPLICATE.md)**
